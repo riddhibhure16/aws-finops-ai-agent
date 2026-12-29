@@ -1,0 +1,2 @@
+# Only needed for --live mode / Bedrock calls; --sample runs on stdlib only
+boto3>=1.34

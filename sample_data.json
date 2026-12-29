@@ -1,0 +1,361 @@
+{
+  "cost_explorer": {
+    "ResultsByTime": [
+      {
+        "TimePeriod": {
+          "Start": "2026-12-01",
+          "End": "2026-12-02"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "42"
+          }
+        },
+        "Groups": [
+          {
+            "Keys": [
+              "Amazon EC2"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "25.2"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon RDS"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "10.5"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon S3"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "6.3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-12-02",
+          "End": "2026-12-03"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "44"
+          }
+        },
+        "Groups": [
+          {
+            "Keys": [
+              "Amazon EC2"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "26.4"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon RDS"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "11.0"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon S3"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "6.6"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-12-03",
+          "End": "2026-12-04"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "41"
+          }
+        },
+        "Groups": [
+          {
+            "Keys": [
+              "Amazon EC2"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "24.6"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon RDS"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "10.25"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon S3"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "6.15"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-12-04",
+          "End": "2026-12-05"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "43"
+          }
+        },
+        "Groups": [
+          {
+            "Keys": [
+              "Amazon EC2"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "25.8"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon RDS"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "10.75"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon S3"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "6.45"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-12-05",
+          "End": "2026-12-06"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "45"
+          }
+        },
+        "Groups": [
+          {
+            "Keys": [
+              "Amazon EC2"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "27.0"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon RDS"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "11.25"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon S3"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "6.75"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-12-06",
+          "End": "2026-12-07"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "42"
+          }
+        },
+        "Groups": [
+          {
+            "Keys": [
+              "Amazon EC2"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "25.2"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon RDS"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "10.5"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon S3"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "6.3"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "TimePeriod": {
+          "Start": "2026-12-07",
+          "End": "2026-12-08"
+        },
+        "Total": {
+          "UnblendedCost": {
+            "Amount": "98"
+          }
+        },
+        "Groups": [
+          {
+            "Keys": [
+              "Amazon EC2"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "58.8"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon RDS"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "24.5"
+              }
+            }
+          },
+          {
+            "Keys": [
+              "Amazon S3"
+            ],
+            "Metrics": {
+              "UnblendedCost": {
+                "Amount": "14.7"
+              }
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "budgets": [
+    {
+      "BudgetName": "monthly-cloud",
+      "BudgetLimit": {
+        "Amount": "1500"
+      },
+      "CalculatedSpend": {
+        "ActualSpend": {
+          "Amount": "1320"
+        },
+        "ForecastedSpend": {
+          "Amount": "1610"
+        }
+      }
+    }
+  ],
+  "ec2": [
+    {
+      "instance_id": "i-0sample1",
+      "state": "running",
+      "avg_cpu_percent": 2.1,
+      "window_days": 14,
+      "monthly_cost_usd": 68
+    },
+    {
+      "instance_id": "i-0sample2",
+      "state": "running",
+      "avg_cpu_percent": 57,
+      "window_days": 14,
+      "monthly_cost_usd": 120
+    }
+  ],
+  "ebs": [
+    {
+      "volume_id": "vol-0sample",
+      "state": "available",
+      "size_gb": 100,
+      "monthly_cost_usd": 10
+    }
+  ],
+  "snapshots": [
+    {
+      "snapshot_id": "snap-0sample",
+      "age_days": 210,
+      "monthly_cost_usd": 6
+    }
+  ],
+  "s3": [
+    {
+      "name": "sample-logs-bucket",
+      "has_lifecycle_policy": false,
+      "monthly_cost_usd": 40
+    }
+  ]
+}
